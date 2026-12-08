@@ -47,6 +47,21 @@ em.swap{animation:swap .5s}@keyframes swap{from{opacity:0;transform:translateY(.
 <div id="hero"></div>
 
 <style>
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}@media(max-width:860px){.two{grid-template-columns:1fr}}
+.way{border-radius:28px;padding:38px 36px;display:flex;flex-direction:column;gap:16px;background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.way:after{content:"";position:absolute;width:260px;height:260px;border-radius:50%;inset-inline-end:-90px;top:-90px;background:radial-gradient(#ffb02055,transparent 70%)}
+.way.y{background:var(--acc);color:var(--ink)}.way.y:after{background:radial-gradient(#ffffff80,transparent 70%)}
+.way .k{font-weight:800;letter-spacing:.08em;font-size:.8rem;color:var(--acc)}.way.y .k{color:var(--ink)}
+.way h3{font-size:clamp(1.5rem,2.6vw,2rem);line-height:1.25}.way>p{color:#bcc0e0}.way.y>p{color:#2a2d4d}
+.way ul{list-style:none;padding:0;display:grid;gap:10px}.way li{padding-inline-start:28px;position:relative}
+.way li:before{content:"✓";position:absolute;inset-inline-start:0;font-weight:800;color:var(--acc)}.way.y li:before{color:var(--ink)}
+.way .eg{font-size:.88rem;border-top:1px solid #ffffff26;padding-top:14px;color:#bcc0e0}.way.y .eg{border-color:#0d103026;color:#2a2d4d}
+.way .tags{display:flex;flex-wrap:wrap;gap:8px}.way .tags>span{border:1px solid currentColor;border-radius:30px;padding:4px 14px;font-size:.8rem;opacity:.85}
+.way .btn{align-self:flex-start;margin-top:auto}.way.y .btn{background:var(--ink);color:#fff}
+</style>
+<section id="solutions"><div class="w" id="sol"></div></section>
+
+<style>
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:30px}.tabs button{border:1px solid var(--line);background:none;border-radius:30px;padding:8px 20px;transition:.25s}.tabs button.on{background:var(--ink);color:#fff}
 .mg{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
 .m{background:#fff;border-radius:24px;overflow:hidden;border:0;text-align:start;transition:transform .35s,box-shadow .35s;display:flex;flex-direction:column;animation:pop .5s both}
