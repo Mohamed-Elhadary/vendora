@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Vendora | Company Profile 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;800&display=swap" rel="stylesheet">
+<style>
+@page{size:297mm 210mm;margin:0}
+:root{--ink:#0d1030;--ink2:#171b45;--acc:#ffb020;--hot:#ff5d3b;--paper:#f4f1ea;--mute:#62647a;--line:#0d10301f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font-family:Alexandria,system-ui,sans-serif;color:var(--ink);background:#555;font-weight:400}
+.pg{width:297mm;height:210mm;position:relative;overflow:hidden;background:var(--paper);padding:13mm 16mm 0;page-break-after:always;break-after:page;margin:0 auto}
+@media screen{.pg{margin:8mm auto;box-shadow:0 6px 30px #0006}}
+.dark{background:var(--ink);color:#fff}
+.hd{display:flex;justify-content:space-between;font-size:8.5pt;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--hot);padding-bottom:3.2mm;border-bottom:.5mm solid var(--ink)}
+.dark .hd{color:var(--acc);border-color:#ffffff40}
+.ft{position:absolute;left:16mm;right:16mm;bottom:8mm;display:flex;justify-content:space-between;align-items:center;font-size:7.5pt;letter-spacing:.12em;color:var(--mute);text-transform:uppercase}
+.dark .ft{color:#ffffff90}
+.wm{display:flex;align-items:center;gap:2mm;font-weight:800;font-size:10pt;letter-spacing:0;text-transform:none;color:var(--ink);direction:ltr}
+.dark .wm{color:#fff}.wm b{color:var(--hot)}.dark .wm b{color:var(--acc)}
+.wm img{width:6.5mm;height:6.5mm}
+h1,h2{font-weight:800;letter-spacing:-.02em;line-height:1.08}
+h2{font-size:34pt;margin-top:10mm}
+h2 em{font-style:normal;color:var(--hot)}.dark h2 em{color:var(--acc)}
+h3{font-size:14pt;font-weight:600;line-height:1.25}
+p{font-size:11pt;line-height:1.6;color:#3c3f58}
+.dark p{color:#c8cae0}
+.lead{font-size:13pt;line-height:1.6;max-width:165mm;margin-top:5mm}
+.k{font-size:7.5pt;letter-spacing:.14em;font-weight:600;text-transform:uppercase;color:var(--hot)}
+.dark .k{color:var(--acc)}
+html[dir=rtl] .hd,html[dir=rtl] .ft,html[dir=rtl] .k{letter-spacing:0}
+html[dir=rtl] h1,html[dir=rtl] h2{letter-spacing:0;line-height:1.3}
+html[dir=rtl] p{line-height:1.8}
+
+/* cover */
+.cover{padding:0;display:grid;grid-template-columns:1fr 118mm}
+.cover .l{padding:16mm 0 0 18mm;position:relative}
+html[dir=rtl] .cover .l{padding:16mm 18mm 0 0}
+.glow{position:absolute;width:160mm;height:160mm;border-radius:50%;background:radial-gradient(circle,#ffb02033,transparent 65%);left:-40mm;top:40mm}
+.logo{display:flex;align-items:center;gap:5mm;direction:ltr;position:relative}
+.logo img{width:17mm;height:17mm}
+html[dir=rtl] .logo{justify-content:flex-end}
+.logo span{font-size:30pt;font-weight:800;letter-spacing:-.02em}.logo span b{color:var(--acc)}
+.cover h1{font-size:38pt;margin-top:26mm;position:relative}
+.cover h1 em{font-style:normal;color:var(--acc)}
+.cover .tag{margin-top:6mm;font-size:12pt;color:#c8cae0;max-width:130mm;position:relative}
+.cover .yr{position:absolute;left:18mm;bottom:12mm;font-size:8.5pt;letter-spacing:.16em;color:#ffffffb0;text-transform:uppercase;line-height:1.8}
+html[dir=rtl] .cover .yr{left:auto;right:18mm;letter-spacing:0}
+.cover .r{background:#fff;margin:12mm 12mm 12mm 0;border-radius:9mm;position:relative;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:2mm;padding:8mm 6mm 14mm}
+html[dir=rtl] .cover .r{margin:12mm 0 12mm 12mm}
+.cover .r img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
+.cover .r .big{grid-row:span 2}
+.cover .r .cap{position:absolute;bottom:5mm;left:0;right:0;text-align:center;font-size:7.5pt;letter-spacing:.16em;color:var(--mute);text-transform:uppercase}
+.stripe{position:absolute;bottom:0;left:0;right:0;height:3mm;background:linear-gradient(90deg,var(--acc),var(--hot))}
+
+/* about */
+.ab{display:grid;grid-template-columns:1fr 1.15fr;gap:14mm}.ab h2{font-size:46pt}.ab .lead{font-size:14pt}.ab p{font-size:12pt}
+.ab p+p{margin-top:3.5mm}
+.facts{position:absolute;left:16mm;right:16mm;bottom:22mm;display:grid;grid-template-columns:repeat(4,1fr);border-top:.5mm solid var(--ink)}
+.facts div{padding:5mm 5mm 0 0;border-inline-end:.3mm solid var(--line)}
+.facts div:last-child{border:0}
+html[dir=rtl] .facts div{padding:5mm 0 0 5mm}
+.facts b{display:block;font-size:40pt;font-weight:800;color:var(--hot);direction:ltr;text-align:start;line-height:1.1}
+html[dir=rtl] .facts b{text-align:right}
+.facts span{font-size:9pt;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.strip{position:absolute;left:16mm;right:16mm;bottom:52mm;height:40mm;display:flex;justify-content:space-between;align-items:flex-end}.strip img{height:100%;mix-blend-mode:multiply}
+.badge{display:inline-block;margin-top:7mm;background:var(--acc);color:var(--ink);font-weight:800;font-size:11pt;padding:3mm 5mm;transform:rotate(-3deg);border-radius:1.5mm}
+
+/* vision */
+.vm{display:grid;grid-template-columns:1fr 1fr;gap:6mm;margin-top:8mm}
+.vm>div{border-radius:4mm;padding:8mm 9mm;min-height:66mm}
+.vm .v{background:var(--hot);color:#fff}.vm .m{background:var(--ink);color:#fff}
+.vm .k{color:#ffffffc0}
+.vm h3{font-size:20pt;margin-top:7mm;line-height:1.35;font-weight:500}
+.vals{display:grid;grid-template-columns:repeat(4,1fr);gap:6mm;margin-top:11mm}
+.vals div{border-top:.5mm solid var(--ink);padding-top:3.5mm}
+.vals h3{font-size:14pt;margin:2.5mm 0 2mm}
+.vals p{font-size:10.5pt;line-height:1.55}
+
+/* two ways */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:6mm;margin-top:6mm}
+.way{border-radius:5mm;padding:8mm;background:var(--ink2);display:grid;grid-template-columns:1fr 46mm;gap:6mm;height:130mm}
+.way.y{background:var(--acc);color:var(--ink)}
+.way.y p,.way.y li{color:var(--ink)}.way.y .k{color:var(--ink)}
+.way h3{font-size:17pt;margin:2.5mm 0 2.5mm}
+.way p{font-size:9.8pt;line-height:1.5}
+.way ul{list-style:none;margin-top:3.5mm}
+.way li{font-size:9.6pt;padding:1.6mm 0 1.6mm 5mm;position:relative;color:#e4e5f2;border-top:.25mm solid #ffffff22}
+.way.y li{border-color:#0d103026}
+html[dir=rtl] .way li{padding:1.6mm 5mm 1.6mm 0}
+.way li:before{content:"";position:absolute;left:0;top:3.3mm;width:2mm;height:2mm;border-radius:50%;background:var(--acc)}
+html[dir=rtl] .way li:before{left:auto;right:0}
+.way.y li:before{background:var(--hot)}
+.way .ph{background:#fff;border-radius:4mm;display:flex;align-items:center;justify-content:center;padding:2mm}
+.way .ph img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
+.way .eg{margin-top:3mm;font-size:8.8pt;font-style:italic;opacity:.85}
+
+/* brand studio */
+.bs{display:grid;grid-template-columns:1fr 128mm;gap:10mm}
+.mocks{display:flex;gap:6mm;justify-content:center;align-items:flex-end;margin-top:10mm;background:var(--ink);border-radius:6mm;padding:14mm 6mm 10mm;height:128mm}
+.mock{--b:#ff5d3b;width:36mm;height:92mm;border-radius:3mm;background:var(--b);padding:2.2mm;box-shadow:0 5mm 8mm #0007,inset -2.5mm 0 0 #0002}
+.mock:nth-child(2){transform:scale(1.12);transform-origin:bottom}
+.mock .top{height:5mm;border-radius:1.4mm;background:#fff;color:var(--b);font-weight:800;font-size:6.5pt;display:flex;align-items:center;justify-content:center;direction:ltr}
+.mock .scr{margin-top:2mm;height:26mm;border-radius:1.8mm;background:radial-gradient(circle at 30% 20%,var(--b),transparent 70%),#0b0d22;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center}
+.mock .scr b{font-size:8.5pt;direction:ltr}.mock .scr small{font-size:4.5pt;letter-spacing:.1em;opacity:.8}
+.mock .gl{margin-top:2mm;height:42mm;border-radius:1.8mm;border:.8mm solid #ffffffcc;background:linear-gradient(transparent 4.6mm,#c9c6d6 4.6mm 5.1mm) 0 .3mm/100% 5.4mm,radial-gradient(ellipse 1.1mm 1.8mm at 50% 55%,var(--b) 95%,transparent) 0 0/3.6mm 5.4mm,linear-gradient(#fff,#ecebf3)}
+.mock .sl{margin:2.2mm auto 0;width:60%;height:4mm;border-radius:1mm;background:#0b0d22aa}
+.mcap{text-align:center;font-size:7.5pt;color:var(--mute);margin-top:3mm}
+.get{margin-top:8mm;display:grid;grid-template-columns:1fr 1fr;gap:4mm 6mm}
+.get div{border-top:.4mm solid var(--ink);padding-top:2.5mm}
+.get h3{font-size:12.5pt}.get p{font-size:10pt;line-height:1.5;margin-top:1mm}
+.who{margin-top:8mm;display:flex;flex-wrap:wrap;gap:2mm}
+.who span{border:.3mm solid var(--ink);border-radius:10mm;padding:1.6mm 4mm;font-size:9.5pt}
+
+/* machines */
+.mg{display:grid;grid-template-columns:repeat(6,1fr);gap:3.5mm;margin-top:6mm}
+.mc{background:#fff;border-radius:3.5mm;overflow:hidden;display:flex;flex-direction:column}
+.mc .im{height:78mm;display:flex;align-items:center;justify-content:center;padding:3mm;background:#fff}.mc .im.dk{background:#050507;padding:0}.mc .im.dk img{mix-blend-mode:normal;max-height:100%}
+.mc .im img{max-width:100%;max-height:100%;object-fit:contain;mix-blend-mode:multiply}
+.mc .tx{padding:3mm 3mm 3.5mm;border-top:.3mm solid var(--line);flex:1}
+.mc h3{font-size:11pt;direction:ltr;text-align:start}
+html[dir=rtl] .mc h3{text-align:right}
+.mc .d{font-size:8.4pt;line-height:1.45;margin-top:1mm;min-height:12mm}
+.mc ul{list-style:none;margin-top:2mm}
+.mc li{font-size:8pt;line-height:1.35;padding:1.4mm 0;border-top:.25mm solid var(--line);color:var(--ink)}
+.mc .g{font-size:6.8pt;letter-spacing:.12em;text-transform:uppercase;color:var(--hot);font-weight:600}
+html[dir=rtl] .mc .g{letter-spacing:0}
+.note{font-size:8.5pt;color:var(--mute);margin-top:4mm}
+
+/* advertise */
+.adt{display:grid;grid-template-columns:1fr 92mm;gap:12mm;align-items:end}
+.tv{padding-top:6mm}
+.tv .sc{height:66mm;border-radius:4mm;border:2.5mm solid #2a2f66;background:radial-gradient(circle at 25% 25%,#ff5d3b,transparent 60%),radial-gradient(circle at 85% 90%,#ffb020,transparent 55%),#0b0d22;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;direction:ltr}
+.tv .sc b{font-size:20pt;font-weight:800;letter-spacing:-.01em}
+.tv .sc small{font-size:8pt;letter-spacing:.14em;text-transform:uppercase;opacity:.85;margin-top:2mm;border:.3mm solid #fff9;border-radius:10mm;padding:1mm 3mm}
+.tv .pill{position:absolute;top:3mm;left:3mm;background:var(--acc);color:var(--ink);font-size:6.5pt;font-weight:800;padding:.6mm 2mm;border-radius:1mm}
+.tv .qr{position:absolute;right:3.5mm;bottom:3.5mm;width:11mm;height:11mm;background:#fff url(qr-web.svg) center/80% no-repeat;border-radius:1mm}
+.tv .stand{width:30mm;height:4mm;background:#2a2f66;margin:0 auto;border-radius:0 0 2mm 2mm}
+.adg{display:grid;grid-template-columns:repeat(4,1fr);margin-top:10mm;border-top:.5mm solid #fff}
+.adg div{padding:6mm 6mm 0 0;border-inline-end:.3mm solid #ffffff25;min-height:50mm}
+.adg div:last-child{border:0}
+html[dir=rtl] .adg div{padding:5mm 0 0 5mm}
+.adg i{font-style:normal;font-size:8pt;color:var(--acc);font-weight:600}
+.adg h3{margin:5mm 0 2mm}
+.adg p{font-size:10.5pt;line-height:1.55}
+.chips{display:flex;flex-wrap:wrap;gap:2mm;margin-top:7mm}
+.chips span{border:.3mm solid #ffffff50;border-radius:10mm;padding:1.8mm 4.5mm;font-size:10pt;color:#fff}
+
+/* hosting */
+.hs{display:grid;grid-template-columns:repeat(3,1fr) 70mm;margin-top:8mm;align-items:stretch}
+.hs .st{border-top:.5mm solid var(--ink);padding:4mm 5mm 0 0;border-inline-end:.3mm solid var(--line)}
+html[dir=rtl] .hs .st{padding:4mm 0 0 5mm}
+.hs .st i{font-style:normal;font-size:8pt;color:var(--hot);font-weight:600}
+.hs .st h3{margin:7mm 0 2.5mm;font-size:16pt}.hs .st p{font-size:11pt}
+.need{background:var(--hot);color:#fff;border-radius:4mm;padding:8mm;margin-inline-start:6mm;min-height:66mm}
+.need .k{color:#ffffffc0}
+.need ul{list-style:none;margin-top:5mm}
+.need li{font-size:15pt;font-weight:500;padding:1.6mm 0}
+.wp{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6mm;margin-top:10mm}
+.wp div{background:#fff;border-radius:3.5mm;padding:8mm 7mm;min-height:50mm}
+.wp h3{font-size:14pt}.wp p{font-size:10.5pt;margin-top:2mm;line-height:1.55}
+
+/* tech */
+.tg{display:grid;grid-template-columns:110mm 1fr;gap:12mm;margin-top:9mm}
+.dash{background:var(--ink2);border-radius:5mm;padding:7mm}
+.dash .row{display:flex;justify-content:space-between;font-size:7.5pt;color:#c8cae0;margin-bottom:4mm}
+.dash .row b{color:#fff;font-size:9pt}
+.bars{display:flex;align-items:flex-end;gap:3mm;height:78mm;border-bottom:.3mm solid #ffffff30}
+.bars i{flex:1;border-radius:1.5mm 1.5mm 0 0;background:linear-gradient(var(--acc),var(--hot))}
+.dash .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:3mm;margin-top:5mm}
+.dash .tiles div{background:#ffffff10;border-radius:2mm;padding:2.5mm 3mm;font-size:7pt;color:#c8cae0}
+.dash .tiles b{display:block;color:#fff;font-size:9.5pt;margin-top:.8mm}
+.dash small{display:block;font-size:6.5pt;color:#ffffff70;margin-top:3mm}
+.fl{display:grid;grid-template-columns:1fr 1fr;gap:0 7mm}
+.fl div{border-top:.3mm solid #ffffff30;padding:4.5mm 0}
+.fl h3{font-size:13pt}.fl p{font-size:10.5pt;line-height:1.5;margin-top:1.2mm}
+.pay{margin-top:7mm}
+
+/* partner */
+.pg6{display:grid;grid-template-columns:repeat(3,1fr);margin-top:8mm;border-top:.5mm solid var(--ink)}
+.pg6 div{padding:6mm 6mm 6mm 0;border-bottom:.3mm solid var(--line);border-inline-end:.3mm solid var(--line);min-height:52mm}
+html[dir=rtl] .pg6 div{padding:4.5mm 0 5mm 6mm}
+.pg6 div:nth-child(3n){border-inline-end:0}
+.pg6 div:nth-child(n+2){padding-inline-start:6mm}
+.pg6 div:nth-child(3n+1){padding-inline-start:0}
+.pg6 i{font-style:normal;font-size:9pt;color:var(--hot);font-weight:600}
+.pg6 h3{margin:6mm 0 2.5mm;font-size:16pt}
+.pg6 p{font-size:11pt}
+
+/* contact */
+.ct{background:var(--hot);color:#fff}
+.ct .hd{color:#fff;border-color:#ffffff60}
+.ct h2{font-size:44pt;margin-top:14mm}
+.ct p.lead{color:#fff;opacity:.92}
+.cl{position:absolute;left:16mm;right:16mm;bottom:30mm;display:grid;grid-template-columns:1fr 1fr 1.25fr auto;gap:6mm;border-top:.4mm solid #ffffff80;border-bottom:.4mm solid #ffffff80;padding:5mm 0}
+.cl .k{color:#ffffffc0}
+.cl b{display:block;font-size:13pt;font-weight:500;margin-top:2mm;direction:ltr;text-align:start}
+html[dir=rtl] .cl b{text-align:right}
+.qrs{display:flex;gap:4mm}
+.qrs figure{text-align:center}
+.qrs img{width:22mm;height:22mm;background:#fff;padding:1.8mm;border-radius:2mm;display:block}
+.qrs figcaption{font-size:6.5pt;letter-spacing:.1em;margin-top:1.2mm;text-transform:uppercase}
+.ct .ft{color:#fff}
+.ct .wm b{color:var(--ink)}
+.sig{position:absolute;right:16mm;top:44mm;font-size:13pt;font-weight:300;letter-spacing:.3em;text-transform:uppercase;opacity:.85;writing-mode:vertical-rl}
+html[dir=rtl] .sig{right:auto;left:16mm;letter-spacing:0}
+</style>
+</head>
+<body>
+<main id="doc"></main>
+<script>
+const AR=/[?&]lang=ar/.test(location.search);
+const T=(a,e)=>AR?a:e;
+document.documentElement.lang=AR?"ar":"en";document.documentElement.dir=AR?"rtl":"ltr";
+const IMG="../img/",SITE="vendora.perfectionllc.site",PHONE="01277770752",PHONEI="+20 127 777 0752",EMAIL="vendora.mena@gmail.com";
+const WM=`<span class="wm"><img src="${IMG}logo-mark.svg" alt=""><span>vend<b>ora</b></span></span>`;
+let n=0;
+const page=(cls,num,label,body)=>`<section class="pg ${cls}">${num?`<div class="hd"><span>${num}</span><span>${label}</span></div>`:""}${body}${num?`<div class="ft">${WM}<span>${SITE}</span></div>`:""}</section>`;
+
+const pages=[];
+/* 1 cover */
+pages.push(`<section class="pg dark cover"><div class="l"><div class="glow"></div><div class="logo"><img src="${IMG}logo-mark.svg" alt=""><span>vend<b>ora</b></span></div>
+<h1>${T('ماكينات بيع ذكية<br><em>بعلامتك، وفي مكانك.</em>','Smart vending,<br><em>in your brand<br>and in your space.</em>')}</h1>
+<p class="tag">${T("ماكينات بيع وقهوة وبيتزا وآيس كريم وفشار وغزل بنات في كل مصر: نخصصها بهوية علامتك، أو نركّبها ونشغّلها في مكانك.","Vending, coffee, pizza, ice cream, popcorn and cotton candy machines across Egypt: branded for your products, or installed and run at your place.")}</p>
+<div class="yr">${T("الملف التعريفي 2026","Company profile 2026")}<br>${SITE}</div></div>
+<div class="r"><img class="big" src="${IMG}vendora-x.jpeg" alt=""><img src="${IMG}coffee.jpeg" alt=""><img src="${IMG}popcorn.jpeg" alt=""><div class="cap">${T("مجموعة فيندورا","The Vendora range")}</div></div><div class="stripe"></div></section>`);
+
+/* 2 about */
+pages.push(page("","01",T("من نحن","About us"),`<div class="ab"><div><h2>${T('البيع الذكي،<br><em>ببساطة.</em>','Vending,<br><em>made simple.</em>')}</h2><div class="badge">${T("شغالة ٢٤ ساعة، ٧ أيام","Open 24 hours, 7 days")}</div></div>
+<div style="padding-top:11mm"><p class="lead" style="margin-top:0">${T("فيندورا شركة مصرية للبيع الذكي. بنورّد ونخصص ونركّب ونشغّل ماكينات البيع والقهوة والماكينات المتخصصة: من السناكس والمشروبات للبيتزا والآيس كريم والفشار وغزل البنات.","Vendora is an Egyptian smart-vending company. We supply, brand, install and run vending, coffee and specialty machines, from snacks and drinks to pizza, ice cream, popcorn and cotton candy.")}</p>
+<p>${T("بنشتغل بطريقتين: يا إما نحوّل الماكينة لنقطة بيع بهوية علامتك التجارية وتبيع فيها منتجاتك، يا إما نركّب ماكينات مليانة في مكانك ونشغّلها بالكامل.","We work two ways. We turn a machine into a sales point in your brand's identity, filled with your own products. Or we place fully stocked machines at your location and run them for you.")}</p>
+<p>${T("إحنا شركة ناشئة، وده معناه إن كل عميل بيتعامل مع المؤسسين مباشرة، بشروط مرنة وماكينة مظبوطة على مكانه وجمهوره.","We are a young company. That means every client works directly with the founders, on flexible terms, with a machine set up around their space and their audience.")}</p></div></div>
+<div class="strip">${["vendora-x.jpeg","coffee.jpeg","pizza.jpeg","icecream.jpeg","popcorn.jpeg","recycling.jpeg"].map(x=>`<img src="${IMG}${x}" alt="">`).join("")}</div><div class="facts">${[["12",T("نوع ماكينة","machine types")],["24/7",T("بيع ومتابعة","selling and monitoring")],["≈1 m²",T("كل اللي الماكينة محتاجاه","is all a machine needs")],["6",T("طرق للشغل معانا","ways to work with us")]].map(f=>`<div><b>${f[0]}</b><span>${f[1]}</span></div>`).join("")}</div>`));
+
+/* 3 vision */
+pages.push(page("","02",T("رؤيتنا","What we stand for"),`<h2>${T('المنتج الصح، في المكان الصح، <em>في أي وقت.</em>','The right product, in the right place, <em>at any hour.</em>')}</h2>
+<div class="vm"><div class="v"><span class="k">${T("الرؤية","Vision")}</span><h3>${T("إن كل مكان في مصر يكون فيه نقطة بيع ذكية، نظيفة، وشغالة طول الوقت.","A smart, clean, always-on point of sale in every busy place in Egypt.")}</h3></div>
+<div class="m"><span class="k">${T("المهمة","Mission")}</span><h3>${T("نساعد العلامات التجارية توصل لعملائها، ونسهّل على الناس يلاقوا اللي محتاجينه، من غير أي مجهود على صاحب المكان.","To help brands reach their customers, and people find what they need, with zero effort for the place that hosts us.")}</h3></div></div>
+<div class="vals">${[["01",T("دايمًا شغالة","Always on"),T("متابعة لحظية لكل ماكينة وإصلاح سريع لأي عطل.","Live monitoring of every machine and fast repairs.")],["02",T("شفافية","Transparency"),T("عقود واضحة وتقارير مبيعات حقيقية، من غير مفاجآت.","Clear contracts and real sales reports, with no surprises.")],["03",T("علامتك أولًا","Your brand first"),T("ماكينة شكلها وتجربتها بهوية علامتك.","A machine that looks and feels like your brand.")],["04",T("نظافة وأمان","Clean and safe"),T("تنظيف دوري ومنتجات مغلفة ومناسبة للعائلات.","Regular cleaning, sealed products, a family-friendly range.")]].map(v=>`<div><span class="k">${v[0]}</span><h3>${v[1]}</h3><p>${v[2]}</p></div>`).join("")}</div>`));
+
+/* 4 two ways */
+const way=(c,k,h,p,li,img,eg)=>`<div class="way ${c}"><div><span class="k">${k}</span><h3>${h}</h3><p>${p}</p><ul>${li.map(x=>`<li>${x}</li>`).join("")}</ul>${eg?`<p class="eg">${eg}</p>`:""}</div><div class="ph"><img src="${IMG}${img}" alt=""></div></div>`;
+pages.push(page("dark","03",T("طريقتين للشغل","Two ways to work"),`<h2>${T('طريقتين تشتغل بيهم <em>مع فيندورا.</em>','Two ways to work <em>with Vendora.</em>')}</h2>
+<div class="two">${way("",T("٠١ · ماكينات بعلامتك","01 · Branded machines"),T("ماكينتك بعلامتك","Your brand, your machine"),T("نخصص الماكينة بلوجو علامتك وألوانها. تملاها بمنتجاتك وتبيع للعميل مباشرة في أي مكان.","We customise the machine in your logo and colours. You fill it with your own products and sell straight to your customers, wherever they are."),[T("تغليف كامل بلوجو وألوان علامتك","A full wrap in your logo and colours"),T("شاشة وواجهة شراء بهوية علامتك","Screen and buying experience in your identity"),T("منتجاتك جوه الماكينة، بتتباع ٢٤ ساعة","Your own products inside, on sale 24/7"),T("تقارير مبيعات ومخزون لحظية","Live sales and stock reports")],"coffee.jpeg",T("مثال: براند حلويات يبيع في المولات، أو براند مستحضرات تجميل في الصيدليات والنوادي.","For example, a sweets brand selling in malls, or a cosmetics brand in pharmacies and clubs."))}
+${way("y",T("٠٢ · ماكينات في مكانك","02 · Machines at your place"),T("ماكينات في مكانك ودايمًا مليانة","Machines at your place, always full"),T("نركّب ماكينات البيع والقهوة في شركتك أو المول أو النادي، مليانة باللي جمهورك عايزه، وإحنا بنعبّي ونصون ونشغّل.","We install vending and coffee machines at your company, mall or club, filled with what your people want. We restock, maintain and run everything."),[T("منتجات مختارة حسب جمهورك","Products chosen around your people"),T("تعبئة وصيانة دورية","Regular restocking and maintenance"),T("دفع بالكروت والمحافظ والتطبيق","Cards, wallets and app payment"),T("من غير أي مجهود تشغيل عليك","No running effort on your side")],"vendora-x.jpeg")}</div>`));
+
+/* 5 branded deep dive */
+const mk=(c,name)=>`<div class="mock" style="--b:${c}"><div class="top">${name}</div><div class="scr"><b>${name}</b><small>NOW AVAILABLE HERE</small></div><div class="gl"></div><div class="sl"></div></div>`;
+pages.push(page("","04",T("ماكينات بعلامتك","Branded machines"),`<div class="bs"><div><h2>${T('علامتك على الماكينة، <em>ومنتجاتك جواها.</em>','Your brand on the outside. <em>Your products inside.</em>')}</h2>
+<p class="lead">${T("ماكينة فيندورا بتبقى فرع صغير لعلامتك: شغال ٢٤ ساعة، في المكان اللي عملاءك فيه، من غير إيجار محل ولا موظفين.","A Vendora machine becomes a small branch of your brand: open 24 hours, right where your customers are, with no shop rent and no staff.")}</p>
+<div class="get">${[[T("تغليف كامل","Full wrap"),T("الماكينة كلها بألوان وتصميم علامتك.","The whole cabinet in your colours and artwork.")],[T("شاشة بهويتك","Your screen"),T("واجهة شراء وإعلانات بشكل علامتك.","A buying screen and ads in your look.")],[T("منتجاتك","Your products"),T("سناكس، حلويات، مستحضرات تجميل، إكسسوارات وغيرها.","Snacks, sweets, cosmetics, accessories and more.")],[T("تقارير لحظية","Live reports"),T("مبيعات ومخزون كل ماكينة من موبايلك.","Sales and stock for every machine on your phone.")]].map(g=>`<div><h3>${g[0]}</h3><p>${g[1]}</p></div>`).join("")}</div>
+<div class="who">${[T("حلويات","Sweets"),T("مستحضرات تجميل","Cosmetics"),T("مشروبات","Drinks"),T("قهوة","Coffee"),T("إكسسوارات","Accessories"),T("إطلاق منتجات","Product launches")].map(x=>`<span>${x}</span>`).join("")}</div></div>
+<div><div class="mocks">${mk("#e11d48","YOUR BRAND")+mk("#ff5d3b","YOUR BRAND")+mk("#2563eb","YOUR BRAND")}</div><p class="mcap">${T("رسم توضيحي: نفس الماكينة بألوان علامات مختلفة. جرّبها بعلامتك على موقعنا.","Illustration: one machine in three brand colours. Try yours on our website.")}</p></div></div>`));
+
+/* 6-7 machines */
+const MS=[
+["Vendora X","vendora-x.jpeg",T("مبرد وطازج","Fresh & chilled"),T("ماكينة بمصعد للأكل الطازج والمشروبات والمنتجات القابلة للكسر","Elevator machine for fresh food, drinks and fragile items"),[T("240–540 منتج","240–540 items"),T('شاشة لمس 21.5"','21.5" touchscreen'),"4–25°C"]],
+["Vendora Chill","fresh.jpg",T("مبرد وطازج","Fresh & chilled"),T("مبردة للسناكس والمشروبات","Refrigerated snacks and drinks"),[T("270–300 منتج","270–300 items"),T('شاشة لمس 10.5"','10.5" touchscreen'),"4–8°C"]],
+["Vendora Slice","pizza.jpeg",T("مبرد وطازج","Fresh & chilled"),T("بيتزا سخنة طازة من الماكينة","Hot, fresh pizza from the machine"),[T("≈ 60–90 بيتزا *","≈ 60–90 pizzas *"),T("≈ 3 دقايق للبيتزا *","≈ 3 min per pizza *"),T("تخزين مبرد 2–5°C *","Chilled storage 2–5°C *")]],
+["Vendora Duo","select.jpg",T("سناكس","Snacks"),T("للمنتجات الجافة أو المبردة","Dry or chilled products"),[T("حتى 384 منتج","Up to 384 items"),T('شاشة لمس 10"','10" touchscreen'),T("قابلة للتخصيص بالكامل","Fully customisable")]],
+["Vendora Mini","go.png",T("سناكس","Snacks"),T("أصغر ماكينة للمنتجات الجافة","Our smallest dry-product machine"),[T("حتى 192 منتج","Up to 192 items"),T('شاشة لمس 10"','10" touchscreen'),T("60 كجم","60 kg")]],
+["Vendora Brew","brew.png",T("مشروبات ساخنة","Hot drinks"),T("15 مشروب ساخن منها القهوة التركي","15 hot drinks, including Turkish coffee"),[T("50 كوب لكل تعبئة","50 cups per refill"),T("تحكم في القوة والسكر واللبن","Strength, sugar and milk"),T("على الترابيزة أو بقاعدة","Table-top or floor")]],
+["Vendora Barista","barista.jpg",T("مشروبات ساخنة","Hot drinks"),T("قهوة تُطحن لكل كوب، في حوالي 60 ثانية","Beans ground for every cup, about 60 seconds"),[T("نظام تحضير إيطالي","Italian brewing system"),T("مطحنة 64 مم","64 mm grinder"),T('شاشة لمس 10.1"','10.1" HD touchscreen')]],
+["Vendora Café","coffee.jpeg",T("مشروبات ساخنة","Hot drinks"),T("قهوة ومشروبات ساخنة من ماكينة أرضية","Coffee and hot drinks, floor-standing"),[T("8–16 مشروب *","8–16 drinks *"),T("≈ 200–300 كوب للتعبئة *","≈ 200–300 cups / refill *"),T('≈ شاشة لمس 21.5" *','≈ 21.5" touchscreen *')]],
+["Vendora Candy","candy.jpg",T("مميزة","Specialty"),T("غزل بنات طازج يُصنع أمام العميل","Cotton candy spun in front of the customer"),[T("30 شكل و4 ألوان و4 نكهات","30 shapes, 4 colours, 4 flavours"),T("حتى 200 قطعة","Up to 200 pieces"),T('شاشة لمس 22"','22" touchscreen')]],
+["Vendora Loop","recycling.jpeg",T("مميزة","Specialty"),T("استرجاع الزجاجات والعلب مقابل نقاط","Takes back bottles and cans for points"),[T("بلاستيك وألومنيوم","Plastic bottles and cans"),T("≈ 300–600 قطعة *","≈ 300–600 items *"),T("نقاط في محفظة التطبيق","Points to the app wallet")]],
+["Vendora Scoop","icecream.jpeg",T("مميزة","Specialty"),T("آيس كريم من الماكينة","Ice cream from a vending machine"),[T("≈ 150–200 كوب أو كون *","≈ 150–200 servings *"),T("≈ 60 ثانية *","≈ 60 seconds *"),T("على عجل وسهلة النقل","On wheels, easy to move")]],
+["Vendora Pop","popcorn.jpeg",T("مميزة","Specialty"),T("فشار طازج بيتعمل جوه الماكينة","Fresh popcorn popped inside the machine"),[T("≈ 100–200 كوب *","≈ 100–200 cups *"),T("≈ 2–3 دقايق *","≈ 2–3 minutes *"),T("نافذة لمتابعة التحضير","A window to watch it pop")]]];
+const DK=["fresh.jpg","select.jpg","barista.jpg","candy.jpg","go.png","brew.png"];
+const card=m=>`<div class="mc"><div class="im${DK.includes(m[1])?" dk":""}"><img src="${IMG}${m[1]}" alt=""></div><div class="tx"><span class="g">${m[2]}</span><h3>${m[0]}</h3><p class="d">${m[3]}</p><ul>${m[4].map(x=>`<li>${x}</li>`).join("")}</ul></div></div>`;
+const NOTE=`<p class="note">${T("* أرقام تقريبية، والمواصفات النهائية بتتأكد في عرض السعر. كل الماكينات بتقبل الكروت والمحافظ الإلكترونية والتطبيق، وكلها ممكن تتغلف بهوية علامتك.","* Approximate figures; exact specifications are confirmed in your quote. All machines take cards, e-wallets and app payment, and every one can be wrapped in your brand.")}</p>`;
+pages.push(page("","05",T("الماكينات","The machines"),`<h2 style="margin-top:7mm">${T('١٢ ماكينة، <em>لكل مكان وجمهور.</em>','Twelve machines, <em>one for every space.</em>')}</h2><div class="mg">${MS.slice(0,6).map(card).join("")}</div>${NOTE}`));
+pages.push(page("","05",T("الماكينات","The machines"),`<h2 style="margin-top:7mm">${T('قهوة وتجارب <em>بتجذب الناس.</em>','Coffee, and treats <em>that draw a crowd.</em>')}</h2><div class="mg">${MS.slice(6).map(card).join("")}</div>${NOTE}`));
+
+/* 8 advertise */
+pages.push(page("dark","06",T("أعلن معانا","Advertise with us"),`<div class="adt"><div><h2>${T('إعلانك على شاشة، <em>في المكان اللي الناس بتقف فيه.</em>','Your brand on a screen, <em>right where people stop.</em>')}</h2>
+<p class="lead">${T("مش لازم تبيع سناكس عشان تعلن معانا. أي نشاط يقدر يوصل للناس اللي واقفة قدام ماكيناتنا.","You don't need to sell snacks to advertise with us. Any business can reach the people standing in front of our machines.")}</p>
+<div class="chips">${[T("بنوك","Banks"),T("اتصالات","Telecoms"),T("تطبيقات","Apps"),T("عقارات","Real estate"),T("مطاعم","Restaurants"),T("فعاليات","Events"),T("علامات استهلاكية","Consumer brands")].map(x=>`<span>${x}</span>`).join("")}</div></div>
+<div class="tv"><div class="sc"><span class="pill">${T("إعلان","AD")}</span><b>YOUR AD HERE</b><small>${T("المس الشاشة للشراء","Tap to shop")}</small><span class="qr"></span></div><div class="stand"></div><p class="mcap" style="color:#ffffff80">${T("رسم توضيحي","Illustration")}</p></div></div>
+<div class="adg">${[[T("فيديو بالشاشة كاملة","Full-screen video"),T("إعلانك بيشتغل والماكينة مستنية، ولما حد يلمس الشاشة تظهر المنتجات.","Your ad plays while the machine is idle; a tap brings up the products.")],[T("لمس ومسح QR","Tap & scan"),T("عروض وأكواد QR الناس تتفاعل معاها في مكانها.","Offers and QR codes people act on right there.")],[T("تغليف كامل","Full wrap"),T("الماكينة كلها بألوان وتصميم علامتك.","The whole machine in your colours and artwork.")],[T("عينات وهدايا","Sampling & giveaways"),T("توزيع عينات وألعاب وجوايز باسم علامتك.","Samples, games and prizes in your name.")]].map((a,i)=>`<div><i>0${i+1}</i><h3>${a[0]}</h3><p>${a[1]}</p></div>`).join("")}</div>`));
+
+/* 9 hosting */
+pages.push(page("","07",T("ماكينة في مكانك","A machine at your place"),`<h2>${T('خدمة كاملة لمكانك. <em>ومن غير مجهود عليك.</em>','A full-service amenity. <em>Zero effort for you.</em>')}</h2>
+<div class="hs">${[[T("معاينة الموقع","Site visit"),T("بنشوف الحركة والمساحة والكهربا ونختار المنتجات المناسبة.","We check footfall, space and power, and pick the right products.")],[T("التركيب","Installation"),T("بنوصّل الماكينة ونركّبها ونجهزها من أول يوم.","We deliver, install and set up the machine, ready on day one.")],[T("إحنا بنشغّل","We run it"),T("تعبئة ونظافة وصيانة ومتابعة عن بُعد.","Restocking, cleaning, repairs and remote monitoring.")]].map((s,i)=>`<div class="st"><i>${T("خطوة","Step")} 0${i+1}</i><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join("")}
+<div class="need"><span class="k">${T("كل اللي محتاجينه منك","All we need from you")}</span><ul><li>${T("≈ 1 م² مساحة","≈ 1 m² of floor space")}</li><li>${T("فيشة كهربا","A power socket")}</li><li>${T("ناس رايحة جاية","Steady footfall")}</li></ul></div></div>
+<div class="wp">${[[T("رسوم خدمة ثابتة","Fixed service fee"),T("رسوم شهرية تشمل التركيب والصيانة والتعبئة، والموظف يدفع ثمن مشترياته.","One monthly fee covers installation, maintenance and restocking; staff pay as they buy.")],[T("رصيد للموظفين","Employee credit"),T("رصيد شهري لكل موظف على التطبيق، والشركة تدفع المستهلك فقط.","Monthly app credit per employee; the company pays only for what is used.")],[T("أماكن تناسبها","Where it fits"),T("مكاتب، مولات، نوادي، جامعات، مستشفيات، محطات، فنادق وصالات انتظار.","Offices, malls, clubs, universities, hospitals, stations, hotels and waiting rooms.")]].map(w=>`<div><h3>${w[0]}</h3><p>${w[1]}</p></div>`).join("")}</div>`));
+
+/* 10 tech */
+pages.push(page("dark","08",T("التكنولوجيا","Technology"),`<h2>${T('كل ماكينة <em>متصلة.</em>','Every machine, <em>connected.</em>')}</h2>
+<div class="tg"><div class="dash"><div class="row"><b>${T("لوحة المتابعة","Dashboard")}</b><span>${T("المبيعات · ٧ أيام","Sales · 7 days")}</span></div><div class="bars">${[55,80,45,95,70,60,88].map(h=>`<i style="height:${h}%"></i>`).join("")}</div>
+<div class="tiles"><div>${T("المخزون","Stock")}<b>${T("تنبيهات لحظية","Live alerts")}</b></div><div>${T("الأسعار","Prices")}<b>${T("تعديل عن بُعد","Remote edit")}</b></div><div>${T("الأعطال","Faults")}<b>${T("تشخيص فوري","Instant check")}</b></div></div><small>${T("رسم توضيحي","Illustration")}</small></div>
+<div><div class="fl">${[[T("إدارة مركزية","Central control"),T("كل ماكيناتك من لوحة واحدة.","All machines in one place.")],[T("مبيعات لحظية","Live sales"),T("بيانات وأداء وتنبيهات نفاد المخزون.","Sales, performance and low-stock alerts.")],[T("أسعار ومنتجات عن بُعد","Remote updates"),T("عدّل بدون زيارة الماكينة.","Change prices and listings without a visit.")],[T("تقارير وصلاحيات","Reports and roles"),T("تقارير تلقائية ومستخدمين بصلاحيات مختلفة.","Automatic reports and multi-user permissions.")],[T("تشخيص عن بُعد","Remote diagnostics"),T("اكتشاف الأعطال وتقليل التوقف.","Spot faults and cut downtime.")],[T("التطبيق","The app"),T("شراء، شحن، رصيد، ولاء ورصيد موظفين.","Buy, top up, balance, loyalty and staff credit.")]].map(f=>`<div><h3>${f[0]}</h3><p>${f[1]}</p></div>`).join("")}</div>
+<div class="chips pay">${[T("كروت لاتلامسية","Contactless cards"),T("محافظ إلكترونية","E-wallets"),"QR",T("التطبيق","App")].map(x=>`<span>${x}</span>`).join("")}</div></div></div>`));
+
+/* 11 partner */
+pages.push(page("","09",T("اشتغل معانا","Partner with us"),`<h2>${T('ماكينة واحدة. <em>طرق كتير للشغل معانا.</em>','One machine. <em>Many ways to work together.</em>')}</h2>
+<div class="pg6">${[[T("ماكينات بعلامتك","Branded machines"),T("ماكينة بهوية علامتك تبيع منتجاتك ٢٤ ساعة.","A machine in your identity selling your products 24/7.")],[T("ماكينة في مكانك","A machine at your place"),T("ماكينات مليانة ومتشغّلة بالكامل في موقعك.","Fully stocked, fully run machines at your location.")],[T("أعلن على الشاشات","Advertise on screens"),T("إعلانات فيديو وQR لأي نشاط.","Video and QR ads for any business.")],[T("ماكينات للفعاليات","Vending for events"),T("ماكينات بهويتك للمؤتمرات والحفلات والمعارض.","Branded machines for conferences, concerts and exhibitions.")],[T("اشتري أو أجّر","Buy or rent"),T("بيع بضمان سنة، أو إيجار 6 أو 12 شهر بصيانة ودعم.","Buy with a one-year warranty, or rent for 6 or 12 months with maintenance and support.")],[T("استثمر","Invest"),T("امتلك ماكينات في مواقع مدروسة ونشغّلها لك، كاش أو إيجار تمويلي.","Own machines in studied locations and we run them, in cash or by finance lease.")]].map((x,i)=>`<div><i>0${i+1}</i><h3>${x[0]}</h3><p>${x[1]}</p></div>`).join("")}</div>`));
+
+/* 12 contact */
+pages.push(`<section class="pg ct"><div class="hd"><span>10</span><span>${T("تواصل معانا","Contact")}</span></div>
+<h2>${T("قولّنا مكانك،<br>ونرشحلك الماكينة.","Tell us your space.<br>We'll match the machine.")}</h2>
+<p class="lead">${T("استشارة ودراسة موقع مجانية. ابعتلنا على واتساب أو كلمنا، ونرد عليك في أسرع وقت.","A free consultation and site study. Message us on WhatsApp or call, and we will get back to you quickly.")}</p>
+<div class="cl"><div><span class="k">${T("تليفون وواتساب","Phone & WhatsApp")}</span><b>${PHONEI}</b></div><div><span class="k">${T("الإيميل","Email")}</span><b>${EMAIL}</b></div><div><span class="k">${T("الموقع","Website")}</span><b>${SITE}</b></div>
+<div class="qrs"><figure><img src="qr-web.svg" alt=""><figcaption>${T("الموقع","Website")}</figcaption></figure><figure><img src="qr-wa.svg" alt=""><figcaption>WhatsApp</figcaption></figure></div></div>
+<div class="ft">${WM}<span>© 2026 Vendora</span></div></section>`);
+
+document.getElementById("doc").innerHTML=pages.join("");
+const P=new URLSearchParams(location.search).get("p");if(P){document.querySelectorAll(".pg").forEach((x,i)=>{if(i!=P-1)x.remove();else x.style.margin="0"})}
+</script>
+</body>
+</html>
